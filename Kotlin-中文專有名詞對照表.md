@@ -40,6 +40,7 @@
   * Dependency Injection 依賴注入
   * Directive 指令
 * E
+  * Enum 列舉
   * Event 事件
   * Extend 繼承
   * Extension 擴充功能
@@ -103,6 +104,7 @@
   * Seed 資料填充
   * Scheduler 排程器
   * Signature 用法
+  * SQL （不翻）
 * T
   * Task 任務
   * Tag 標籤
