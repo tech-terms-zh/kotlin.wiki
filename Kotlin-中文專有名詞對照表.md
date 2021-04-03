@@ -51,6 +51,7 @@
   * Form 表單
   * Function 函式
 * G
+  * Generic 泛型
   * Guide 導引
   * Generator 產生器
 * H
