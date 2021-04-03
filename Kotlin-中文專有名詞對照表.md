@@ -3,7 +3,7 @@
 * A
   * Aggregate 聚合
   * Array 陣列
-  * Argument 參數
+  * Argument 引數
   * Assets 資源檔
   * Authentication 認證
   * Authorization 授權
@@ -80,6 +80,7 @@
   * Object 物件
 * P
   * Package 套件
+  * Paramater 參數
   * Provider 提供者
   * Prefix 前綴
   * Presenter 呈現器
