@@ -59,6 +59,7 @@
   * Header 標頭
   * Hook 掛勾
 * I
+  * infix 內綴
   * Instance 實例
   * inheritance 繼承
   * implements 實作
