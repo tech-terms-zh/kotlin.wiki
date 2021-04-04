@@ -80,6 +80,8 @@
   * Namespace 命名空間
 * O
   * Object 物件
+  * Overload 多載
+  * Override 覆寫
 * P
   * Package 套件
   * Paramater 參數
