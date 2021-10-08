@@ -69,6 +69,7 @@
 * K
   * Key 鍵
 * L
+  * Lazy Loading 延遲載入
   * Listener 監聽器
   * Library 函式庫
 * M
