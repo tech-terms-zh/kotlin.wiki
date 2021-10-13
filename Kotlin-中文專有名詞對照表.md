@@ -28,6 +28,8 @@
   * constructor 建構子
   * Cookie (不翻)
   * Contract (不翻)
+  * Contravariance 反變
+  * Covariance 協變
   * Credentials 憑證
   * Closure 閉包
   * Configuration 設定
