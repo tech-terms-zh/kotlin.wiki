@@ -124,6 +124,7 @@
   * Type-hint 型別提示
   * Ternary statement 三元運算子
   * Throw (Exception) 拋出（例外）
+  * Trailing comma 末端逗號
 * U
 * V
   * View 視圖
