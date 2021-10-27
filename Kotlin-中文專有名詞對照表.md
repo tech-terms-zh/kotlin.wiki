@@ -37,6 +37,7 @@
 * D
   * Database-Transactions 資料庫交易
   * Deferred Providers 緩載提供者
+  * Debugger 除錯工具
   * Driver 驅動
   * Dependency 依賴
   * Dependency Injection 依賴注入
